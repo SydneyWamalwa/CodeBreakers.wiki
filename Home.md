@@ -1,7 +1,7 @@
 ## Team Members
 
 - Sydney Erik Wamalwa (SydneyWamalwa)
-- [Member Name 3] ([GitHub Alias])
+- [Member Name 3] (Rodney Gitonga)
 - [Member Name 1] ([GitHub Alias])
 - [Member Name 4] ([GitHub Alias])
 
