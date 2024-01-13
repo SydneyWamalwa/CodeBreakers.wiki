@@ -19,7 +19,7 @@
 
 ## Project Information
 
-- Project Proposal: [link]
+- Project Proposal: [[Project Proposal](https://docs.google.com/document/d/1Y-aTzymYPljDZZeSQ40cJeiAbP_w7IYjaL1azVWs7ro/edit?usp=sharing)]
 - Repository: [link]
 - Planning documents: [links]
 
