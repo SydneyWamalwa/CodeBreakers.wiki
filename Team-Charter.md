@@ -29,7 +29,7 @@ Our goal is to develop a user-friendly web application that empowers users to de
 - We will meet using Google Meets
 - The meetings have been added to the calendar
 - We will communicate regularly using Whatsapp
-- We will share documents using GitHub Wiki
+- We will share documents using Email
 - We will manage our project tasks using GitHub Projects
 
 ## Expectations
