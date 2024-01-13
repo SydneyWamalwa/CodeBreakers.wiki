@@ -21,7 +21,7 @@ Our goal is to develop a user-friendly web application that empowers users to de
 
 - Project Proposal: [[Project Proposal](https://docs.google.com/document/d/1Y-aTzymYPljDZZeSQ40cJeiAbP_w7IYjaL1azVWs7ro/edit?usp=sharing)]
 - Repository: [CodeBreakers Repository](https://github.com/SydneyWamalwa/CodeBreakers)
-- Planning documents: [links]
+- Planning documents: [Project Planning Documents](https://docs.google.com/document/d/12gAv-fXHFpc4pPLWzTNDBj55aX9XjuhjBivwgFs-27s/edit?usp=sharing)
 
 ## Processes
 
