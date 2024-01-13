@@ -47,10 +47,10 @@ Team members will...
 
 Key dates, deadlines, and milestones for our project are:
 
-- [Event]:
-- MVP Demo:
-- [Event]:
-- Final Demo:
+- Project Planning and Design:08.01.2024-19.01.2024
+- MVP Demo:07.02.2024
+- Deployment and Testing:08.02.2024-28.02.2024
+- Final Demo:13.01.2024
 
 ## Weekly Sprint Report Schedule
 
