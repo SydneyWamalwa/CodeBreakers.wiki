@@ -25,7 +25,7 @@ Our goal is to develop a user-friendly web application that empowers users to de
 
 ## Processes
 
-- Our team will meet weekly at [Saturday 1000h EAT]
+- Our team will meet weekly at Saturday 1000h EAT and Monday 2100h EAT
 - We will meet using Google Meets
 - The meetings have been added to the calendar
 - We will communicate regularly using Whatsapp
