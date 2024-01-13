@@ -15,20 +15,20 @@
 
 ## Goal
 
-[statement of your team's goal]
+Our goal is to develop a user-friendly web application that empowers users to design and customize t-shirts according to their preferences. By providing a seamless and engaging platform, we aim to enable users to express their creativity and style through personalized t-shirt designs. The application will offer an intuitive design interface, high-quality customization options, and a smooth ordering process to ensure a delightful user experience.
 
 ## Project Information
 
 - Project Proposal: [[Project Proposal](https://docs.google.com/document/d/1Y-aTzymYPljDZZeSQ40cJeiAbP_w7IYjaL1azVWs7ro/edit?usp=sharing)]
-- Repository: [link]
+- Repository: [CodeBreakers Repository](https://github.com/SydneyWamalwa/CodeBreakers)
 - Planning documents: [links]
 
 ## Processes
 
-- Our team will meet weekly at [day / time]
-- We will meet using [tool]
-- The meetings [have / have not] been added to the calendar
-- We will communicate regularly using [tool(s)]
+- Our team will meet weekly at [Saturday 1000h EAT]
+- We will meet using Google Meets
+- The meetings have been added to the calendar
+- We will communicate regularly using Whatsapp
 - We will share documents using GitHub Wiki
 - We will manage our project tasks using GitHub Projects
 
@@ -36,18 +36,12 @@
 
 The sprint lead will...
 
-- [List the responsibilities that the sprint lead will have each week.]
-- Example: Facilitate sprint planning meetings to select tasks from the product backlog.
-- Example: Submit the weekly Sprint Report to Gradescope before the deadline.
-- Example: Regularly review the sprint board and ensure that all team members are updating tasks.
+- The Sprint Lead will be responsible for coordinating weekly meetings, ensuring task progress, and submitting the sprint report on the agreed-upon schedule. They will also act as a point of contact for team coordination.
+
 
 Team members will...
 
-- [List the responsibilities that the remaining team members will have each week.]
-- Example: Attend and actively participate in all team meetings, including daily stand-ups, sprint planning, and retrospectives.
-- Example: Regularly communicate and collaborate with team members, sharing progress and addressing challenges.
-- Example: Actively work on and complete assigned tasks in line with the sprint goals.
-- Example: Provide regular sprint standup updates.
+- Each team member is expected to contribute actively to discussions, meet individual task deadlines, and communicate effectively regarding any challenges or roadblocks they encounter.
 
 ## Key Dates and Milestones
 
