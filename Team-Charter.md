@@ -60,13 +60,13 @@ The Sprint Lead will rotate each week, according to this schedule:
 
 | Week   | Sprint Lead   |
 | ------ | ------------- |
-| 2      |               |
-| 3      |               |
-| 4      |               |
-| 5      |               |
-| 6      |               |
-| 7      |               |
-| 8      |               |
-| 9      |               |
+| 2      | Brian Etemesi |
+| 3      | Laura Mutua   |
+| 4      | Sydney Erik Wamalwa |
+| 5      | Rodney Gitonga|
+| 6      | Brian Etemesi |
+| 7      | Laura Mutua   |
+| 8      | Sydney Erik Wamalwa|
+| 9      | Rodney Gitonga|
 
 Each week, update the sprint report on the project wiki page. Team members should add the tasks they completed, and any links relevant to the task.
