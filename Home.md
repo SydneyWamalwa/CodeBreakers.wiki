@@ -2,7 +2,7 @@
 
 - Sydney Erik Wamalwa (SydneyWamalwa)
 - Rodney Gitonga (R-gitongaa)
-- [Member Name 1] ([GitHub Alias])
+- laura mwelu mutua (lauramutua)
 - Brian Etemesi (BrianEtemesi)
 
 ## Project Materials
