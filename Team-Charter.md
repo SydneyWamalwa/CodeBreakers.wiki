@@ -1,4 +1,4 @@
-# [Project] Team Charter
+# Pop Kulture Team Charter
 
 > **Instructions**
 >
